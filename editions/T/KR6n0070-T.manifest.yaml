@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6n0070/T/v1
+canonical_location: https://kanripo.org/bkk/KR6n0070/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 攝大乘義章卷第四
+  identifiers:
+    krp: KR6n0070
+    cbeta: T85n2809
+    cbeta_old_id: T85n2809
+    authorityid: CA0004829
+    json_key: T2809
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2809.xml
+    old_id: T85n2809
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0070_000-T.yaml, hash: 'sha256:fc88b35cbac9bf7ad5c6c4c6eac69dc90297ef9ad7b184db42314b11402937bf'}
+  - {seq: 4, filename: KR6n0070_004-T.yaml, hash: 'sha256:32dfe8a2451b732cdb4c354267e0910c33875582c579d6d49f7c5ded3a7aa749'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6n0070_000-T.markers.yaml, hash: 'sha256:1431b30d92292e66b1611e1d4377897d6f04a2472b8e48a762703ac526c61435'}
+  - {seq: 4, role: markers, filename: assets/KR6n0070_004-T.markers.yaml, hash: 'sha256:67cd050183934378e481b8889f1999dd6ca561d2aefdfd2e513c49ae39a6d188'}
+table_of_contents:
+- ref:
+    seq: 4
+    marker_id: KR6n0070_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 14325
+  label: 攝大乘義章卷第四
+  type: juan
+  level: 1
+hash: sha256:aaa6963d586f491fb8fba2244a4311bacd2155b7c36c2ef9bca4f0e8de68090f

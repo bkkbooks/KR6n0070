@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6n0070/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 攝大乘義章卷第四
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2809.xml
+    old_id: T85n2809
+hash: sha256:fc88b35cbac9bf7ad5c6c4c6eac69dc90297ef9ad7b184db42314b11402937bf
