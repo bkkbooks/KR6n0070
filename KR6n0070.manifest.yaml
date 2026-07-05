@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6n0070_000.yaml, hash: 'sha256:fc88b35cbac9bf7ad5c6c4c6eac69dc90297ef9ad7b184db42314b11402937bf'}
-  - {seq: 4, filename: KR6n0070_004.yaml, hash: 'sha256:3b34e71ece817cfe8992de80e07e2fe68ab658da20f8ec9b16fccc97ab90bab7'}
+  - {seq: 4, filename: KR6n0070_004.yaml, hash: 'sha256:32dfe8a2451b732cdb4c354267e0910c33875582c579d6d49f7c5ded3a7aa749'}
   markers:
-  - {seq: 4, role: markers, filename: assets/KR6n0070_004.markers.yaml, hash: 'sha256:e8eb45af78d5aba810c46af8e59c17b4b8f7232f7863b08cf07ce211d0558f05'}
+  - {seq: 0, role: markers, filename: assets/KR6n0070_000.markers.yaml, hash: 'sha256:4670242f335172df467e6d84f11e4ceac9c4841d3e871d705475df86f71f1722'}
+  - {seq: 4, role: markers, filename: assets/KR6n0070_004.markers.yaml, hash: 'sha256:756d44fd0e989f7ad908428784add817c2e3fef43b9571be3bece803ada95012'}
 table_of_contents:
 - ref:
     seq: 4
@@ -31,9 +32,6 @@ table_of_contents:
   label: 攝大乘義章卷第四
   type: juan
   level: 1
-hash: sha256:e8f6f65881adcb09929ff7d78a21c470ed191dc287a41e3e711591e5b762e24a
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:e8aa6f5e3318561c26ae4a98aabc52e44b2732bb6035010076b3450967d39127
 editions:
 - short: T
