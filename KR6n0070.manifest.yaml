@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6n0070/v1
 canonical_location: https://kanripo.org/bkk/KR6n0070/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 攝大乘義章卷第四
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6n0070_000.yaml, hash: 'sha256:fc88b35cbac9bf7ad5c6c4c6eac69dc90297ef9ad7b184db42314b11402937bf'}
-  - {seq: 4, filename: KR6n0070_004.yaml, hash: 'sha256:32dfe8a2451b732cdb4c354267e0910c33875582c579d6d49f7c5ded3a7aa749'}
+  - {seq: 4, filename: KR6n0070_004.yaml, hash: 'sha256:378a4f0d0624a113b8764b0a5388957af84556f60354fe3f46bdef3205229799'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6n0070_000.markers.yaml, hash: 'sha256:4670242f335172df467e6d84f11e4ceac9c4841d3e871d705475df86f71f1722'}
-  - {seq: 4, role: markers, filename: assets/KR6n0070_004.markers.yaml, hash: 'sha256:756d44fd0e989f7ad908428784add817c2e3fef43b9571be3bece803ada95012'}
+  - {seq: 4, role: markers, filename: assets/KR6n0070_004.markers.yaml, hash: 'sha256:90cfc8f4a6ef55d988f1b99b05b3f74da48d7513b33ad0d8d44096a7711965cc'}
 table_of_contents:
 - ref:
     seq: 4
@@ -32,6 +32,9 @@ table_of_contents:
   label: 攝大乘義章卷第四
   type: juan
   level: 1
-hash: sha256:e8aa6f5e3318561c26ae4a98aabc52e44b2732bb6035010076b3450967d39127
+hash: sha256:0c93a674efacb757b785418cd41f51ded88531388c94b612990a695eea37bdb3
 editions:
 - short: T
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
